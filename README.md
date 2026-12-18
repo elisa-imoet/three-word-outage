@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/elisa-imoet/three-word-outage/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-funniest-three-word-production-793ef318)
 [![reward](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/elisa-imoet/three-word-outage/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-funniest-three-word-production-793ef318)
 
-A three-word production outage alert with a brief parenthetical reason: the restore is improv because the backups were never rehearsed.
+Fresh three-word production outage alert replacing the restore-improv entry: Grandma deployed on Friday, and she only meant to check the weather.
 
 ## Run it
 
